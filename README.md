@@ -1,4 +1,5 @@
 # CREATIVE OS
+<img width="2560" height="1326" alt="image" src="https://github.com/user-attachments/assets/a3fa7281-eeee-4dac-b80a-0ebe6daa366f" />
 
 **AI-assisted agency operations and workflow automation platform**
 
